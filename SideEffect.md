@@ -18,3 +18,4 @@ Side effect - 指一个method 如果对外界产生了影响，就可以说有si
 
 比如composable - should be without side effect，避免不可预期的结果。因为compose fun 可能被recompose，0次到100次，这个行为是不可预期的，如果在compose里写入了对外界有影响的code,我们就不会预知这些不完全或者重复调用行为，会对外界有什么影响。
 
+
